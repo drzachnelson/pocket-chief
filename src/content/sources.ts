@@ -489,6 +489,21 @@ export const PARATHYROIDECTOMY_PLAYBOOK_SOURCE = "00000000-0000-4000-8000-000000
 export const SCORE_THYROIDECTOMY_SOURCE = "00000000-0000-4000-8000-000000003080";
 export const SCORE_PARATHYROIDECTOMY_SOURCE = "00000000-0000-4000-8000-000000003081";
 
+// Breast atypia and LCIS, 2026-12-22: 09100 block.
+export const SCORE_ATYPIA_LCIS_SOURCE = "00000000-0000-4000-8000-000000009100";
+export const ATYPIA_LCIS_GUIDELINE_SOURCE = "00000000-0000-4000-8000-000000009101";
+export const FISER_ATYPIA_LCIS_SOURCE = "00000000-0000-4000-8000-000000009102";
+export const LCIS_LONGITUDINAL_SOURCE = "00000000-0000-4000-8000-000000009103";
+export const TBCRC_020_SOURCE = "00000000-0000-4000-8000-000000009104";
+export const LCIS_PATHOLOGY_REVIEW_SOURCE = "00000000-0000-4000-8000-000000009105";
+export const NONCLASSIC_LCIS_REVIEW_SOURCE = "00000000-0000-4000-8000-000000009106";
+export const PURE_FEA_UPGRADE_SOURCE = "00000000-0000-4000-8000-000000009107";
+export const NSABP_P1_SOURCE = "00000000-0000-4000-8000-000000009108";
+export const STAR_P2_UPDATE_SOURCE = "00000000-0000-4000-8000-000000009109";
+export const MAP3_SOURCE = "00000000-0000-4000-8000-00000000910a";
+export const IBIS_II_SOURCE = "00000000-0000-4000-8000-00000000910b";
+export const TAM01_SOURCE = "00000000-0000-4000-8000-00000000910c";
+
 export const suppliedSources: SuppliedSource[] = [
   {
     id: SCORE_SVC_SOURCE,
@@ -5144,5 +5159,121 @@ export const suppliedSources: SuppliedSource[] = [
     url: "https://www.surgicalcore.org/modulecontent.aspx?id=1000787",
     suppliedAt: "2026-11-15T00:00:00.000Z",
     details: "Added for the November 15, 2026 thyroid and parathyroid batch as the SCORE module behind the parathyroidectomy playbook. Licensed module read locally; paraphrased. Figures and videos were not reviewed.",
+  },
+  {
+    id: SCORE_ATYPIA_LCIS_SOURCE,
+    title: "SCORE curriculum module: Atypical Hyperplasia, Flat Epithelial Atypia, and Lobular Carcinoma in Situ",
+    kind: "website",
+    citation: "Stejskal IJ, Erdrich J. \"Atypical Hyperplasia, Flat Epithelial Atypia, and Lobular Carcinoma in Situ.\" Surgical Council on Resident Education (SCORE) Portal, Breast module, November 10, 2026.",
+    url: "https://www.surgicalcore.org/modulecontent.aspx?id=1000449",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Owner-supplied PDF of all 13 pages, printed December 22, 2026. Read in full and paraphrased; its histology images were not reproduced. Points raised for owner sign-off: (1) it gives the NSABP P-1 reduction after LCIS as 58% and as hormone receptor-positive cancer, while the 1998 report says 56% for invasive cancer, so the topic uses the trial report; (2) it calls raloxifene equivalent to tamoxifen and lists uterine cancer as a side effect of both, while the 2010 STAR update found raloxifene less effective and with about half the endometrial cancer; (3) it groups FEA with lesions that raise risk in either breast, then calls the risk low; (4) it does not discuss florid LCIS, which the topic takes from the 2026 guideline.",
+  },
+  {
+    id: ATYPIA_LCIS_GUIDELINE_SOURCE,
+    title: "ASBrS/SBI/CAP 2026 guideline on proliferative lesions with atypia and LCIS",
+    kind: "article",
+    citation: "Nakhlis F, Bedrosian I, King TA, et al. American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2026 guidelines for the management of proliferative lesions with atypia and lobular carcinoma in situ. JAMA Surg. 2026;161(10):1076-1083. doi:10.1001/jamasurg.2026.3552.",
+    url: "https://doi.org/10.1001/jamasurg.2026.3552",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added beyond the supplied module; pending owner sign-off. The full text was NOT read: it was not accessible during authoring. Statements rest on the published abstract, an indexed excerpt of the recommendation list (margins of cancer resections), and the radiology key-points commentary in Diagnostic Imaging, September 16, 2026, which supplies the five ADH observation criteria, the second pathology review, the 6-month mammogram, and the MRI position. The public-comment draft was seen but nothing is cited from it. Check the wording against the full text before approval.",
+  },
+  {
+    id: FISER_ATYPIA_LCIS_SOURCE,
+    title: "Fiser ABSITE Review, 8th edition: atypical hyperplasia and LCIS",
+    kind: "book",
+    citation: "Fiser SM. The ABSITE Review, 8th edition. Chapter 24, Breast, pages 289, 293, and 294.",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Owner-supplied chapter text. Used for the board-keyed positions: ADH as premalignant with 15% and 3% upgrade, ALH and LCIS as markers, 40% lifetime cancer after LCIS in either breast, excise-or-follow for classic LCIS and ALH, the post-core excision table, no calcifications in LCIS, and the Gail model's exclusion of LCIS history. OCR text; page numbers follow the scan markers.",
+  },
+  {
+    id: LCIS_LONGITUDINAL_SOURCE,
+    title: "LCIS 29-year longitudinal experience",
+    kind: "article",
+    citation: "King TA, et al. Lobular carcinoma in situ: a 29-year longitudinal experience evaluating clinicopathologic features and breast cancer risk. J Clin Oncol. 2015;33(33):3945-3952. doi:10.1200/JCO.2015.61.4743.",
+    url: "https://doi.org/10.1200/JCO.2015.61.4743",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 26371145). Counts invasive cancer and DCIS together, which is part of why its 2% annual figure is higher than the board figure for invasive cancer.",
+  },
+  {
+    id: TBCRC_020_SOURCE,
+    title: "TBCRC 020: lobular neoplasia on core biopsy",
+    kind: "article",
+    citation: "Nakhlis F, et al. Incidence of adjacent synchronous invasive carcinoma and/or ductal carcinoma in-situ in patients with lobular neoplasia on core biopsy: results from a prospective multi-institutional registry (TBCRC 020). Ann Surg Oncol. 2016;23(3):722-728. doi:10.1245/s10434-015-4922-4.",
+    url: "https://doi.org/10.1245/s10434-015-4922-4",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 26542585). 77 patients excised; discordant cases were excluded.",
+  },
+  {
+    id: LCIS_PATHOLOGY_REVIEW_SOURCE,
+    title: "Lobular carcinoma in situ: pathology review",
+    kind: "article",
+    citation: "Wen HY, Brogi E. Lobular carcinoma in situ. Surg Pathol Clin. 2018;11(1):123-145. doi:10.1016/j.path.2017.09.009.",
+    url: "https://doi.org/10.1016/j.path.2017.09.009",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 29413653). Used only for the risk factor and nonobligate precursor wording.",
+  },
+  {
+    id: NONCLASSIC_LCIS_REVIEW_SOURCE,
+    title: "Pleomorphic and florid LCIS systematic review",
+    kind: "article",
+    citation: "Ferrucci M, et al. Pleomorphic and florid lobular carcinoma in situ of the breast: a systematic review of current evidence and knowledge gaps. Breast. 2026;86:104711. doi:10.1016/j.breast.2026.104711.",
+    url: "https://doi.org/10.1016/j.breast.2026.104711",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 41643481). Recurrence by margin comes from 258 pure cases with a median 50 months of follow-up, in retrospective series.",
+  },
+  {
+    id: PURE_FEA_UPGRADE_SOURCE,
+    title: "Pure FEA upgrade meta-analysis",
+    kind: "article",
+    citation: "Wahab RA, et al. Upgrade rate of pure flat epithelial atypia diagnosed at core needle biopsy: a systematic review and meta-analysis. Radiol Imaging Cancer. 2021;3(1):e200116. doi:10.1148/rycan.2021200116.",
+    url: "https://doi.org/10.1148/rycan.2021200116",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 33778758). Its authors still favored excision unless more than 90% of calcifications were removed; the 2026 guideline does not. Two other pooled estimates run higher: 7.5% in higher-quality studies (Rudin 2017) and 8.8% (Ferre 2022). The 17% this paper reports is ADH found at excision, not cancer.",
+  },
+  {
+    id: NSABP_P1_SOURCE,
+    title: "NSABP P-1 tamoxifen prevention trial",
+    kind: "article",
+    citation: "Fisher B, et al. Tamoxifen for prevention of breast cancer: report of the National Surgical Adjuvant Breast and Bowel Project P-1 Study. J Natl Cancer Inst. 1998;90(18):1371-1388. doi:10.1093/jnci/90.18.1371.",
+    url: "https://doi.org/10.1093/jnci/90.18.1371",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 9747868). Reports 56% after LCIS and 86% after atypical hyperplasia; the SCORE module prints 58% for LCIS.",
+  },
+  {
+    id: STAR_P2_UPDATE_SOURCE,
+    title: "NSABP STAR P-2 trial, 81-month update",
+    kind: "article",
+    citation: "Vogel VG, et al. Update of the National Surgical Adjuvant Breast and Bowel Project Study of Tamoxifen and Raloxifene (STAR) P-2 trial: preventing breast cancer. Cancer Prev Res (Phila). 2010;3(6):696-706. doi:10.1158/1940-6207.CAPR-10-0076.",
+    url: "https://doi.org/10.1158/1940-6207.CAPR-10-0076",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 20404000). Invasive cancer risk ratio 1.24, endometrial cancer 0.55, thromboembolic events 0.75, raloxifene to tamoxifen. The 2006 first report found the two equivalent for invasive cancer, which is the SCORE position.",
+  },
+  {
+    id: MAP3_SOURCE,
+    title: "MAP.3 exemestane prevention trial",
+    kind: "article",
+    citation: "Goss PE, et al. Exemestane for breast-cancer prevention in postmenopausal women. N Engl J Med. 2011;364(25):2381-2391. doi:10.1056/NEJMoa1103507.",
+    url: "https://doi.org/10.1056/NEJMoa1103507",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 21639806).",
+  },
+  {
+    id: IBIS_II_SOURCE,
+    title: "IBIS-II anastrozole prevention trial, long-term results",
+    kind: "article",
+    citation: "Cuzick J, et al. Use of anastrozole for breast cancer prevention (IBIS-II): long-term results of a randomised controlled trial. Lancet. 2020;395(10218):117-122. doi:10.1016/S0140-6736(19)32955-1.",
+    url: "https://doi.org/10.1016/S0140-6736(19)32955-1",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 31839281).",
+  },
+  {
+    id: TAM01_SOURCE,
+    title: "TAM-01 low-dose tamoxifen trial, 10-year follow-up",
+    kind: "article",
+    citation: "Lazzeroni M, et al. Randomized placebo controlled trial of low-dose tamoxifen to prevent recurrence in breast noninvasive neoplasia: a 10-year follow-up of TAM-01 study. J Clin Oncol. 2023;41(17):3116-3121. doi:10.1200/JCO.22.02900.",
+    url: "https://doi.org/10.1200/JCO.22.02900",
+    suppliedAt: "2026-12-22T00:00:00.000Z",
+    details: "Added during review; abstract read on PubMed (PMID 36917758). 500 women: 20% ADH, 11% LCIS, 69% DCIS. Hazard ratio 0.58; the significant subgroup result is in DCIS.",
   },
 ];

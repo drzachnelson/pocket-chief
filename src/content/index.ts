@@ -2,6 +2,7 @@ import { acuteMesentericIschemiaTopic } from "@/content/topics/acute-mesenteric-
 import { necrotizingSoftTissueInfectionsTopic } from "@/content/topics/necrotizing-soft-tissue-infections";
 import { esophagealPerforationTopic } from "@/content/topics/esophageal-perforation";
 import { pilonidalDiseaseTopic } from "@/content/topics/pilonidal-disease";
+import { atypiaLcisTopic } from "@/content/topics/atypical-hyperplasia-flat-epithelial-atypia-and-lcis";
 import { breastAbscessAndMastitisTopic } from "@/content/topics/breast-abscess-and-mastitis";
 import { gastrointestinalForeignBodiesTopic } from "@/content/topics/gastrointestinal-foreign-bodies";
 import { abdominalCompartmentSyndromeTopic } from "@/content/topics/abdominal-compartment-syndrome";
@@ -155,6 +156,7 @@ export const libraryTopics: Topic[] = [
   esophagealPerforationTopic,
   pilonidalDiseaseTopic,
   breastAbscessAndMastitisTopic,
+  atypiaLcisTopic,
   gastrointestinalForeignBodiesTopic,
   abdominalCompartmentSyndromeTopic,
   thermalInjuryBurnsTopic,
