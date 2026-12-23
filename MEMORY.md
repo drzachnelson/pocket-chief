@@ -618,3 +618,14 @@ Decision: the SCORE module "Segmentectomy and Lobectomy" is the outline entry He
 - **Open, owner-only.** SCORE disagrees with itself on adenoma size: this module resects over 4 cm in a high-risk type, the Primary Hepatic Neoplasms module over 5 cm. Left as a split, not resolved. The module's bile-leak ladder (percutaneous drainage first, sphincterotomy seldom) is gentler than the topic's ERCP pearl, which was left unchanged.
 - **Not carried in:** HCC and cholangiocarcinoma contraindications to resection, cystadenoma, the remnant formula and its 30 to 40% and over 40% bands, hepatic artery thrombosis, laparoscopic port and hybrid technique. They are listed in the source's `details` for a later deepening.
 - `buzz mem set pocket-chief-score-gaps` was not run: it needs a Buzz key this session does not have.
+
+## Breast atypia and LCIS topic (December 22, 2026)
+
+Decision: one topic, `atypical-hyperplasia-flat-epithelial-atypia-and-lcis`, for the outline's single entry on ADH, ALH, FEA, and LCIS, filed under Benign Breast Disease. The value is the side-by-side, so it was not split by lesion. Built from the owner-supplied SCORE module (November 10, 2026), the Fiser breast chapter, and the 2026 ASBrS/SBI/CAP guideline. **Draft, pending Zach's clinical sign-off.**
+
+- **Organizing idea:** upgrade risk decides excision, future risk decides surveillance and medication. LCIS at about 1% per year in either breast gets its own warning block because a board question turned on it.
+- **Trial numbers come from the trials, not the module.** SCORE prints 58% for tamoxifen after LCIS in NSABP P-1; the 1998 report says 56%. SCORE calls raloxifene equivalent to tamoxifen; the 81-month STAR update gives a risk ratio of 1.24, so it is a split row.
+- **The 2026 guideline full text was not read.** Statements rest on its abstract, an indexed excerpt, and a key-points commentary, and the source's `details` say so. Check them against the paper before approval.
+- **Aliases moved** from Percutaneous Breast Biopsy and Cyst Aspiration to this topic: ADH, atypical ductal hyperplasia, FEA, flat epithelial atypia, atypical lobular hyperplasia, high-risk breast lesion. The biopsy topic now auto-links here. No clinical text in that topic changed.
+- **Open, owner-only, in the biopsy topic:** (1) its source note says a "2026 ASBrS/SBI/CAP guideline" with ADH observation criteria could not be confirmed; it was published August 19, 2026 (JAMA Surg, doi 10.1001/jamasurg.2026.3552) and the packet's criteria match it. (2) Its FEA upgrade range of 10% to 17% is higher than SCORE (0% to 5%) and the pooled 5%; 17% is the rate of ADH found at excision in the 2021 meta-analysis, so the range may be mixing the two.
+- **Source ids:** 09100 to 0910c; topic 09120 and 09121.
